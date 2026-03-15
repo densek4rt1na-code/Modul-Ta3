@@ -12,7 +12,7 @@ body {
   width: 320px;
   padding: 30px;
   border-radius: 8px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 5px 15px rgba(255, 255, 255, 0.2);
 }
 
 .auth-box h2 {
@@ -50,14 +50,16 @@ body {
 .hidden {
   display: none;
 }
+
 body {
   font-family: Arial, sans-serif;
   height: 100vh;
   background-image: url("bg.png");
-  background-size: cover;        
-  background-position: center;   
+  background-size: cover;
+  background-position: center;
   background-repeat: no-repeat;
 }
+
 .back-home {
   display: inline-block;
   margin-bottom: 16px;
@@ -69,12 +71,13 @@ body {
 .back-home:hover {
   text-decoration: underline;
 }
-body{
-background-image: url("bg.png");
-background-size: cover;
-background-position: center;
-background-repeat: no-repeat;
-height: 100vh;
-margin: 0;
-font-family: Arial, sans-serif;
+
+body {
+  background-image: url("bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
 }
